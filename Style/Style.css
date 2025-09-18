@@ -1,0 +1,144 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+ .barre-de-navigation ul li {
+   display: inline-block;
+   /* Permet de régler les marges et dimensions */
+   margin-right: 15px;
+   /* Ajoute un espacement entre les éléments */
+   font-family: 'Roboto', sans-serif;
+   background-color: white;
+ }
+
+ /* Style de la page en continu */
+ body {
+   font-family: 'Roboto', sans-serif;
+   margin: 0;
+   padding: 40px;
+   /* marge intérieure de la page */
+   background: #fff;
+   /* fond blanc comme une feuille */
+   color: #333;
+   line-height: 1.6;
+ }
+
+ /* Supprimer l’effet cartes */
+ section {
+   padding: 10px 0;
+   margin: 0;
+   /* pas de marge externe */
+   border: none;
+   /* pas de bordure */
+   box-shadow: none;
+   /* pas d’ombre */
+   background: transparent;
+   /* fond transparent */
+ }
+
+ .Profile img {
+   width: 120px;
+   height: auto;
+   border-radius: 50%;
+   margin: 10px auto;
+   display: block;
+ }
+
+ iframe {
+   width: 400px;
+   height: 225px;
+   max-width: 100%;
+   border-radius: 8px;
+ }
+
+
+ /* Titres */
+ h1,
+ h2 {
+   color: #2c3e50;
+   margin-bottom: 8px;
+   margin-top: 25px;
+ }
+
+ /* Paragraphes et listes */
+ p,
+ li {
+   margin: 4px 0;
+ }
+
+ /* Navigation (au besoin en haut de page) */
+ .barre-de-navigation ul {
+   list-style: none;
+   display: flex;
+   justify-content: center;
+   background: #2c3e50;
+   padding: 0;
+   margin: 0 0 30px 0;
+   /* petit espace sous la navbar */
+ }
+
+ .barre-de-navigation li {
+   margin: 0 15px;
+ }
+
+ .barre-de-navigation a {
+   color: #fff;
+   padding: 15px;
+   text-decoration: none;
+ }
+
+ .barre-de-navigation a:hover {
+   background: #0077cc;
+   border-radius: 4px;
+ }
+
+ /* Champs du formulaire */
+ form {
+   display: flex;
+   flex-direction: column;
+   /* Aligne tous les champs en colonne */
+   max-width: 400px;
+   /* Largeur max du formulaire */
+   margin: 0;
+   /* pas de centrage */
+ }
+
+ label {
+   margin-bottom: 5px;
+   font-weight: bold;
+ }
+
+ input,
+ textarea {
+   margin-bottom: 15px;
+   /* espace entre chaque champ */
+   padding: 10px;
+   border: 1px solid #ccc;
+   border-radius: 6px;
+   font-family: inherit;
+ }
+
+ button {
+   background: #0077cc;
+   color: white;
+   border: none;
+   padding: 10px;
+   border-radius: 6px;
+   cursor: pointer;
+ }
+
+ button:hover {
+   background: #005fa3;
+ }
+
+ /* Pied de page */
+
+ footer {
+   text-align: center;
+   background: #2c3e50;
+   color: white;
+   padding: 20px 10px;
+   margin-top: 20px;
+ }
+
+ footer a {
+   color: #00ccff;
+ }
